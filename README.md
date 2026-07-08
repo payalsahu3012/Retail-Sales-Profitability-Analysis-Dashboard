@@ -1,173 +1,186 @@
-# Sales & Profitability Analysis – SQL + Power BI
+# 📊 Retail Sales Profitability Analysis Dashboard
 
-This project demonstrates an end-to-end, business-led analytical workflow combining SQL as the calculation layer with Power BI for modelling and visual storytelling.
+## 📌 Project Overview
 
-Using a transactional Global Superstore dataset, the analysis focuses on comparing sales performance, profitability, discounting behaviour, and shipping cost efficiency across global markets.
+The **Retail Sales Profitability Analysis Dashboard** is an interactive Power BI project that provides comprehensive insights into retail business performance. It enables users to monitor sales, profitability, customer behavior, and regional performance through dynamic visualizations and KPIs.
 
-The primary objective was to produce transparent, decision-ready metrics rather than visually dense or purely technical outputs.
-
-The dashboard highlights situations where high revenue does not translate into strong profit margins, as well as cases where operational costs or discount pressure significantly impact profitability.
-
-The final output is a concise, business-oriented report designed to support pricing, discount optimisation strategies, and logistics efficiency discussions for non-technical stakeholders.
+The dashboard helps businesses identify profitable products, analyze sales trends, evaluate discount impacts, and make data-driven decisions for improved business growth.
 
 ---
 
-## Project Overview
+## 🎯 Objectives
 
-This analysis focuses on answering key business questions at **market level**, including:
-
-- Which markets generate the highest sales?
-- Which markets are the most profitable?
-- How do discount strategies differ across regions?
-- How does shipping cost impact profitability?
-
-The workflow follows a clear sequence:
-**raw data → SQL aggregation → Power BI modelling → business insights**.
+* Analyze overall sales and profit performance.
+* Identify top-performing and low-performing products.
+* Compare sales across regions and customer segments.
+* Monitor monthly and yearly sales trends.
+* Evaluate the impact of discounts on profitability.
+* Support strategic business decisions using interactive dashboards.
 
 ---
 
-## Dataset
+## 📈 Dashboard Features
 
-The project is based on the **Global Superstore** dataset, a commonly used retail dataset available on Kaggle.
-
-- Source: Kaggle – Global Superstore Dataset
-- Original data contains transactional-level sales records across multiple global markets.
-- The dataset was cleaned and transformed before analysis.
-
-Files used in this project:
-- `Global_Superstore.csv` – original raw dataset
-- `global_superstore_clean.csv` – cleaned version used for analysis
-- `market_summary.csv` – market-level aggregated dataset created using SQL
+* 📌 Sales Overview
+* 💰 Profitability Analysis
+* 🌍 Regional Sales Performance
+* 📦 Category & Sub-Category Analysis
+* 📅 Monthly & Yearly Sales Trends
+* 👥 Customer Segment Analysis
+* 🎛️ Interactive Filters & Slicers
+* 📊 Key Performance Indicators (KPIs)
 
 ---
 
-## Tools Used
+## 📊 Key Performance Indicators (KPIs)
 
-- **SQL (MySQL)** – data aggregation and metric calculation  
-- **Power BI** – data modelling, measures, and dashboard creation  
-- **Excel / CSV** – source and intermediate datasets  
-
-
----
-
-## Skills Demonstrated
-
-- Writing analytical SQL queries for aggregation and KPI creation  
-- Designing end-to-end data pipelines (SQL → BI)  
-- Financial and profitability analysis  
-- Interpreting margin, cost, and discount structures  
-- Building decision-focused dashboards  
-- Translating technical outputs into business insights
+* Total Sales
+* Total Profit
+* Profit Margin (%)
+* Number of Orders
+* Average Order Value
+* Total Quantity Sold
+* Top Performing Products
+* Best Performing Regions
 
 ---
 
-## Repository Structure
+## 🛠️ Tools & Technologies
 
-```text
-sales-profitability-analysis-sql-powerbi/
-│
-├── data/
-│   ├── Global_Superstore.csv
-│   ├── global_superstore_clean.csv
-│   └── market_summary.csv
-│
-├── sql/
-│   ├── 00_create_table.sql
-│   └── 01_analysis_queries.sql
-│
-├── powerbi/
-│   ├── sales-profitability-analysis-sql-powerbi.pbix
-│   └── Theme.json
-│
-├── screenshots/
-│   ├── dashboard-overview.png
-│   ├── sql_market_level_aggregation.png
-│   ├── model_powerbi.png
-│   └── market_summary_table_powerbi.png
-│
-└── README.md
+| Tool                  | Purpose                        |
+| --------------------- | ------------------------------ |
+| Power BI              | Dashboard Development          |
+| Power Query           | Data Cleaning & Transformation |
+| DAX                   | Measures & Calculated Columns  |
+| Microsoft Excel / CSV | Dataset                        |
+
+---
+
+## 📂 Dataset
+
+The dashboard is built using retail sales transaction data containing the following fields:
+
+* Order ID
+* Order Date
+* Customer Name
+* Segment
+* Region
+* State
+* Category
+* Sub-Category
+* Product Name
+* Sales
+* Quantity
+* Discount
+* Profit
+
+---
+
+## 📷 Dashboard Preview
+
+> Add your dashboard screenshot here.
+
+Example:
+
+```
+Images/
+ └── Dashboard.png
 ```
 
 ---
 
-## SQL Analysis
+## 📌 Business Insights
 
-SQL was used to aggregate transactional data into a **market-level summary table**.
+The dashboard answers important business questions such as:
 
-Key metrics calculated in SQL:
-- Total Sales
-- Total Profit
-- Profit Margin (%)
-- Average Discount (%)
-- Shipping Cost as % of Sales
-
-The final query groups data by market and prepares it for direct use in Power BI.
-
-Example output (market-level aggregation):
-
-| Market        | Total Sales | Total Profit | Profit Margin (%) | Avg Discount (%) | Shipping Cost (%) |
-|--------------|------------:|-------------:|------------------:|-----------------:|------------------:|
-| Asia Pacific | 800,511.75  | 125,049.47   | 15.62             | 8.56             | 15.61             |
-| Europe       | 503,568.21  | 89,122.08    | 17.70             | 8.75             | 16.37             |
-| LATAM        | 236,263.49  | 34,929.35    | 14.78             | 6.92             | 17.40             |
-| Africa       | 115,205.93  | 27,541.85    | 23.91             | 1.30             | 16.28             |
-| USCA         | 55,259.64   | 12,271.60    | 22.21             | 14.90            | 9.19              |
+* Which products generate the highest profit?
+* Which regions contribute the most revenue?
+* How do discounts affect profitability?
+* Which customer segments are most valuable?
+* What are the monthly and yearly sales trends?
+* Which product categories require improvement?
 
 ---
 
-## Power BI Dashboard
+## 📁 Project Structure
 
-The aggregated dataset was imported into Power BI and modelled for analysis.
-
-The dashboard includes:
-
-- **Total Sales by Market**
-- **Profit Margin (%) by Market**
-- **Average Discount (%) by Market**
-- **Shipping Cost as % of Sales by Market**
-
-
-All visuals are built using SQL-derived metrics to ensure consistency and data accuracy.
-
----
-
-### Dashboard Overview
-
-![Dashboard](screenshots/dashboard-overview.png)
-
-> Dashboard built in Power BI using SQL-aggregated market-level data.
+```text
+Retail-Sales-Profitability-Analysis-Dashboard/
+│
+├── Dashboard.pbix
+├── Dataset/
+│   └── Retail_Sales_Data.xlsx
+├── Images/
+│   └── Dashboard.png
+├── README.md
+└── LICENSE
+```
 
 ---
 
-## Key Business Insights
+## 🚀 How to Use
 
-- **Africa and USCA** achieve the highest profit margins despite lower sales volumes.
-- **Asia Pacific** leads in total sales but underperforms in profitability.
-- **USCA** maintains strong margins while applying aggressive discounting.
-- **LATAM** shows the highest shipping cost burden relative to sales, limiting profit potential.
+1. Clone this repository.
 
-These insights highlight opportunities for margin optimisation and cost efficiency improvements.
+```bash
+git clone https://github.com/yourusername/Retail-Sales-Profitability-Analysis-Dashboard.git
+```
 
----
+2. Open the `Dashboard.pbix` file in **Power BI Desktop**.
 
-## Notes
+3. Refresh the dataset if necessary.
 
-- The project is designed in a **recruitment-style format**: clear, focused, and business-driven.
-- Emphasis is placed on **decision support**, not technical complexity.
-- All calculations are transparent and reproducible.
+4. Explore the dashboard using filters and slicers.
 
 ---
 
+## 📌 Project Highlights
 
-## Deliverables
-
-- SQL scripts (aggregation and KPI calculations)
-- Power BI dashboard (.pbix)
-- Cleaned and aggregated datasets
-- Project documentation (README)
+* Interactive Power BI Dashboard
+* Dynamic KPIs
+* Drill-down Visualizations
+* Clean and Responsive Layout
+* Business-Oriented Insights
+* Easy to Customize
 
 ---
 
-## About This Project
-This project is part of my professional data analytics portfolio and demonstrates practical SQL and Power BI skills in a real-world business context.
+## 🎯 Future Improvements
 
+* Sales Forecasting
+* Customer Churn Analysis
+* Inventory Management Dashboard
+* Real-Time Data Integration
+* Automated Data Refresh
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+If you have suggestions or improvements:
+
+1. Fork the repository.
+2. Create a new branch.
+3. Commit your changes.
+4. Submit a Pull Request.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**
+
+* GitHub: https://github.com/yourusername
+* LinkedIn: https://linkedin.com/in/yourprofile
+
+---
+
+⭐ If you found this project useful, please consider giving it a **Star** on GitHub!
