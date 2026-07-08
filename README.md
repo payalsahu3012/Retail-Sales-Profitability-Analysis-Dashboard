@@ -78,16 +78,7 @@ The dashboard is built using retail sales transaction data containing the follow
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
-
-Example:
-
-```
-Images/
- └── Dashboard.png
-```
-
----
+> dashboard-overview.png
 
 ## 📌 Business Insights
 
@@ -99,23 +90,6 @@ The dashboard answers important business questions such as:
 * Which customer segments are most valuable?
 * What are the monthly and yearly sales trends?
 * Which product categories require improvement?
-
----
-
-## 📁 Project Structure
-
-```text
-Retail-Sales-Profitability-Analysis-Dashboard/
-│
-├── Dashboard.pbix
-├── Dataset/
-│   └── Retail_Sales_Data.xlsx
-├── Images/
-│   └── Dashboard.png
-├── README.md
-└── LICENSE
-```
-
 ---
 
 ## 🚀 How to Use
@@ -155,31 +129,11 @@ git clone https://github.com/yourusername/Retail-Sales-Profitability-Analysis-Da
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome!
-
-If you have suggestions or improvements:
-
-1. Fork the repository.
-2. Create a new branch.
-3. Commit your changes.
-4. Submit a Pull Request.
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 👨‍💻 Author
+Payal Sahu
 
-**Your Name**
-
-* GitHub: https://github.com/yourusername
-* LinkedIn: https://linkedin.com/in/yourprofile
+* GitHub: https://github.com/payalsahu3012
+* LinkedIn: https://linkedin.com/in/payal-sahu-3012h/
 
 ---
 
